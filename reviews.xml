@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+  <status>success</status>
+  <message>Reviews fetched successfully</message>
+
+  <data>
+    <summary>
+      <total_reviews>5</total_reviews>
+      <average_rating>4.0</average_rating>
+      <rating_breakdown>
+        <five_star>2</five_star>
+        <four_star>2</four_star>
+        <three_star>0</three_star>
+        <two_star>1</two_star>
+        <one_star>0</one_star>
+      </rating_breakdown>
+    </summary>
+
+    <reviews>
+      <review>
+        <review_id>rev_001</review_id>
+        <review_source>Shopee</review_source>
+        <rating>5</rating>
+        <title>Sulit na sulit!</title>
+        <comment>Mabilis ang delivery at maayos ang packaging. Gumagana perfectly yung item.</comment>
+        <review_date>2026-01-08T10:15:00Z</review_date>
+        <last_updated>2026-01-08T10:15:00Z</last_updated>
+
+        <reviewer>
+          <user_id>usr_201</user_id>
+          <username>buyer_juan</username>
+          <display_name>Juan</display_name>
+          <profile_picture />
+        </reviewer>
+
+        <review_target>
+          <type>product</type>
+          <target_id>prd_010</target_id>
+          <target_name>Wireless Earbuds</target_name>
+        </review_target>
+
+        <likes>56</likes>
+        <dislikes>1</dislikes>
+        <verified>true</verified>
+
+        <attachments>
+          <attachment>
+            <type>image</type>
+            <url>https://example.com/reviews/earbuds.jpg</url>
+          </attachment>
+        </attachments>
+
+        <admin_moderation>
+          <is_flagged>false</is_flagged>
+          <flag_reason />
+          <status>approved</status>
+        </admin_moderation>
+
+        <replies />
+      </review>
+
+      <review>
+        <review_id>rev_002</review_id>
+        <review_source>Lazada</review_source>
+        <rating>4</rating>
+        <title>Okay naman</title>
+        <comment>Maganda quality pero medyo late dumating.</comment>
+        <review_date>2026-01-07T09:40:00Z</review_date>
+        <last_updated>2026-01-07T09:40:00Z</last_updated>
+
+        <reviewer>
+          <user_id>usr_202</user_id>
+          <username>lazada_user88</username>
+          <display_name>Maria L.</display_name>
+          <profile_picture />
+        </reviewer>
+
+        <review_target>
+          <type>product</type>
+          <target_id>prd_011</target_id>
+          <target_name>Electric Fan</target_name>
+        </review_target>
+
+        <likes>21</likes>
+        <dislikes>3</dislikes>
+        <verified>true</verified>
+
+        <attachments />
+
+        <admin_moderation>
+          <is_flagged>false</is_flagged>
+          <flag_reason />
+          <status>approved</status>
+        </admin_moderation>
+
+        <replies />
+      </review>
+
+      <review>
+        <review_id>rev_003</review_id>
+        <review_source>StoryGraph</review_source>
+        <rating>4</rating>
+        <title>Emotional but slow-paced</title>
+        <comment>I liked the character development, pero medyo mabagal ang simula.</comment>
+        <review_date>2026-01-06T13:10:00Z</review_date>
+        <last_updated>2026-01-06T13:10:00Z</last_updated>
+
+        <reviewer>
+          <user_id>usr_203</user_id>
+          <username>booklover23</username>
+          <display_name>Anna</display_name>
+          <profile_picture />
+        </reviewer>
+
+        <review_target>
+          <type>book</type>
+          <target_id>bk_002</target_id>
+          <target_name>The Priory of the Orange Tree</target_name>
+        </review_target>
+
+        <likes>34</likes>
+        <dislikes>2</dislikes>
+        <verified>false</verified>
+
+        <attachments />
+
+        <admin_moderation>
+          <is_flagged>false</is_flagged>
+          <flag_reason />
+          <status>approved</status>
+        </admin_moderation>
+
+        <replies />
+      </review>
+
+      <review>
+        <review_id>rev_004</review_id>
+        <review_source>Goodreads</review_source>
+        <rating>5</rating>
+        <title>A masterpiece</title>
+        <comment>Beautifully written. The world-building and characters are amazing.</comment>
+        <review_date>2026-01-05T16:45:00Z</review_date>
+        <last_updated>2026-01-05T16:45:00Z</last_updated>
+
+        <reviewer>
+          <user_id>usr_204</user_id>
+          <username>readerqueen</username>
+          <display_name>Claire</display_name>
+          <profile_picture />
+        </reviewer>
+
+        <review_target>
+          <type>book</type>
+          <target_id>bk_010</target_id>
+          <target_name>Six of Crows</target_name>
+        </review_target>
+
+        <likes>89</likes>
+        <dislikes>0</dislikes>
+        <verified>false</verified>
+
+        <attachments />
+
+        <admin_moderation>
+          <is_flagged>false</is_flagged>
+          <flag_reason />
+          <status>approved</status>
+        </admin_moderation>
+
+        <replies />
+      </review>
+
+      <review>
+        <review_id>rev_005</review_id>
+        <review_source>Grab</review_source>
+        <rating>2</rating>
+        <title>Late arrival</title>
+        <comment>Mabait si driver pero late dumating at hindi sumunod sa route.</comment>
+        <review_date>2026-01-04T18:30:00Z</review_date>
+        <last_updated>2026-01-04T18:30:00Z</last_updated>
+
+        <reviewer>
+          <user_id>usr_205</user_id>
+          <username>grabuser_ph</username>
+          <display_name>Mark</display_name>
+          <profile_picture />
+        </reviewer>
+
+        <review_target>
+          <type>driver</type>
+          <target_id>drv_003</target_id>
+          <target_name>Grab Driver - Juan D.</target_name>
+        </review_target>
+
+        <likes>12</likes>
+        <dislikes>8</dislikes>
+        <verified>true</verified>
+
+        <attachments />
+
+        <admin_moderation>
+          <is_flagged>false</is_flagged>
+          <flag_reason />
+          <status>approved</status>
+        </admin_moderation>
+
+        <replies />
+      </review>
+    </reviews>
+
+    <pagination>
+      <current_page>1</current_page>
+      <per_page>10</per_page>
+      <total_pages>1</total_pages>
+    </pagination>
+  </data>
+</response>

@@ -1,0 +1,179 @@
+{
+  "status": "success",
+  "message": "Reviews fetched successfully",
+  "data": {
+    "summary": {
+      "total_reviews": 5,
+      "average_rating": 4.0,
+      "rating_breakdown": {
+        "5_star": 2,
+        "4_star": 2,
+        "3_star": 0,
+        "2_star": 1,
+        "1_star": 0
+      }
+    },
+    "reviews": [
+      {
+        "review_id": "rev_001",
+        "review_source": "Shopee",
+        "rating": 5,
+        "title": "Sulit na sulit!",
+        "comment": "Mabilis ang delivery at maayos ang packaging. Gumagana perfectly yung item.",
+        "review_date": "2026-01-08T10:15:00Z",
+        "last_updated": "2026-01-08T10:15:00Z",
+        "reviewer": {
+          "user_id": "usr_201",
+          "username": "buyer_juan",
+          "display_name": "Juan",
+          "profile_picture": null
+        },
+        "review_target": {
+          "type": "product",
+          "target_id": "prd_010",
+          "target_name": "Wireless Earbuds"
+        },
+        "likes": 56,
+        "dislikes": 1,
+        "verified": true,
+        "attachments": [
+          {
+            "type": "image",
+            "url": "https://example.com/reviews/earbuds.jpg"
+          }
+        ],
+        "admin_moderation": {
+          "is_flagged": false,
+          "flag_reason": null,
+          "status": "approved"
+        },
+        "replies": []
+      },
+      {
+        "review_id": "rev_002",
+        "review_source": "Lazada",
+        "rating": 4,
+        "title": "Okay naman",
+        "comment": "Maganda quality pero medyo late dumating.",
+        "review_date": "2026-01-07T09:40:00Z",
+        "last_updated": "2026-01-07T09:40:00Z",
+        "reviewer": {
+          "user_id": "usr_202",
+          "username": "lazada_user88",
+          "display_name": "Maria L.",
+          "profile_picture": null
+        },
+        "review_target": {
+          "type": "product",
+          "target_id": "prd_011",
+          "target_name": "Electric Fan"
+        },
+        "likes": 21,
+        "dislikes": 3,
+        "verified": true,
+        "attachments": [],
+        "admin_moderation": {
+          "is_flagged": false,
+          "flag_reason": null,
+          "status": "approved"
+        },
+        "replies": []
+      },
+      {
+        "review_id": "rev_003",
+        "review_source": "StoryGraph",
+        "rating": 4,
+        "title": "Emotional but slow-paced",
+        "comment": "I liked the character development, pero medyo mabagal ang simula.",
+        "review_date": "2026-01-06T13:10:00Z",
+        "last_updated": "2026-01-06T13:10:00Z",
+        "reviewer": {
+          "user_id": "usr_203",
+          "username": "booklover23",
+          "display_name": "Anna",
+          "profile_picture": null
+        },
+        "review_target": {
+          "type": "book",
+          "target_id": "bk_002",
+          "target_name": "The Priory of the Orange Tree"
+        },
+        "likes": 34,
+        "dislikes": 2,
+        "verified": false,
+        "attachments": [],
+        "admin_moderation": {
+          "is_flagged": false,
+          "flag_reason": null,
+          "status": "approved"
+        },
+        "replies": []
+      },
+      {
+        "review_id": "rev_004",
+        "review_source": "Goodreads",
+        "rating": 5,
+        "title": "A masterpiece",
+        "comment": "Beautifully written. The world-building and characters are amazing.",
+        "review_date": "2026-01-05T16:45:00Z",
+        "last_updated": "2026-01-05T16:45:00Z",
+        "reviewer": {
+          "user_id": "usr_204",
+          "username": "readerqueen",
+          "display_name": "Claire",
+          "profile_picture": null
+        },
+        "review_target": {
+          "type": "book",
+          "target_id": "bk_010",
+          "target_name": "Six of Crows"
+        },
+        "likes": 89,
+        "dislikes": 0,
+        "verified": false,
+        "attachments": [],
+        "admin_moderation": {
+          "is_flagged": false,
+          "flag_reason": null,
+          "status": "approved"
+        },
+        "replies": []
+      },
+      {
+        "review_id": "rev_005",
+        "review_source": "Grab",
+        "rating": 2,
+        "title": "Late arrival",
+        "comment": "Mabait si driver pero late dumating at hindi sumunod sa route.",
+        "review_date": "2026-01-04T18:30:00Z",
+        "last_updated": "2026-01-04T18:30:00Z",
+        "reviewer": {
+          "user_id": "usr_205",
+          "username": "grabuser_ph",
+          "display_name": "Mark",
+          "profile_picture": null
+        },
+        "review_target": {
+          "type": "driver",
+          "target_id": "drv_003",
+          "target_name": "Grab Driver - Juan D."
+        },
+        "likes": 12,
+        "dislikes": 8,
+        "verified": true,
+        "attachments": [],
+        "admin_moderation": {
+          "is_flagged": false,
+          "flag_reason": null,
+          "status": "approved"
+        },
+        "replies": []
+      }
+    ],
+    "pagination": {
+      "current_page": 1,
+      "per_page": 10,
+      "total_pages": 1
+    }
+  }
+}
